@@ -6,3 +6,5 @@ spring:
       env: default # optional
       label: master # optional
       uri: http://localhost:8888 # optional
+  config:
+    import: "configserver:"
